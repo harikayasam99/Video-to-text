@@ -1,0 +1,5 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+ffmpeg-8.0.1-essentials_build/

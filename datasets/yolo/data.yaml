@@ -1,0 +1,14 @@
+path: datasets/yolo
+train: images
+val: images
+
+names:
+  0: person
+  1: laptop
+  2: whiteboard
+  3: projector
+  4: slide
+  5: mobile_phone
+  6: code_editor
+  7: diagram
+  8: terminal

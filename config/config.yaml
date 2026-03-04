@@ -1,0 +1,24 @@
+device: cuda
+
+video:
+  frame_rate: 1        # 1 frame per second
+  max_duration: 1800   # seconds
+
+audio:
+  whisper_model: medium
+
+yolo:
+  model: yolov8s.pt
+  conf_threshold: 0.6
+
+clip:
+  model: ViT-B-32
+  similarity_threshold: 0.3
+
+blip:
+  model: blip-base
+
+paths:
+  raw_videos: data/raw_videos
+  frames: data/frames
+  audio: data/audio

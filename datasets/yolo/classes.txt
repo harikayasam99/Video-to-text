@@ -1,0 +1,9 @@
+person
+laptop
+whiteboard
+projector
+slide
+mobile_phone
+code_editor
+diagram
+terminal

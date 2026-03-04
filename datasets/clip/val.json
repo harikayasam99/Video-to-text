@@ -1,0 +1,12 @@
+[
+  {
+    "image": "data/frames\\video919\\frame_000007.jpg",
+    "label": "slide presentation",
+    "confidence": 0.9400949478149414
+  },
+  {
+    "image": "data/frames\\video919\\frame_000000.jpg",
+    "label": "slide presentation",
+    "confidence": 0.7441199421882629
+  }
+]

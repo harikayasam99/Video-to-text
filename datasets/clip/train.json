@@ -1,0 +1,42 @@
+[
+  {
+    "image": "data/frames\\video919\\frame_000004.jpg",
+    "label": "slide presentation",
+    "confidence": 0.9505809545516968
+  },
+  {
+    "image": "data/frames\\video919\\frame_000006.jpg",
+    "label": "slide presentation",
+    "confidence": 0.9152792096138
+  },
+  {
+    "image": "data/frames\\video919\\frame_000002.jpg",
+    "label": "slide presentation",
+    "confidence": 0.37141844630241394
+  },
+  {
+    "image": "data/frames\\video919\\frame_000009.jpg",
+    "label": "slide presentation",
+    "confidence": 0.6081300377845764
+  },
+  {
+    "image": "data/frames\\video919\\frame_000008.jpg",
+    "label": "slide presentation",
+    "confidence": 0.4331373870372772
+  },
+  {
+    "image": "data/frames\\video919\\frame_000003.jpg",
+    "label": "slide presentation",
+    "confidence": 0.5931872129440308
+  },
+  {
+    "image": "data/frames\\video919\\frame_000005.jpg",
+    "label": "slide presentation",
+    "confidence": 0.7210577726364136
+  },
+  {
+    "image": "data/frames\\video919\\frame_000001.jpg",
+    "label": "hands-on demo",
+    "confidence": 0.3579641282558441
+  }
+]

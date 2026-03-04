@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Video Summarizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <div class="container">
+    <h1>🎥 Video to Text Summarization</h1>
+    <p class="subtitle">Upload a video and get an AI-generated summary</p>
+
+    <form id="uploadForm">
+      <input type="file" id="video" accept="video/*" required>
+
+      <select id="lang">
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+        <option value="te">Telugu</option>
+        <option value="ta">Tamil</option>
+        <option value="fr">French</option>
+      </select>
+
+      <button type="submit">Summarize Video</button>
+    </form>
+
+    <div id="result">
+      <h3>Summary</h3>
+      <p id="summaryText"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

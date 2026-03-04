@@ -1,0 +1,6 @@
+theory_explanation
+coding_demonstration
+slide_presentation
+diagram_explanation
+hands_on_demo
+discussion

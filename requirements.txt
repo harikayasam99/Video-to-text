@@ -1,0 +1,34 @@
+# ---------- Core ----------
+numpy
+opencv-python
+Pillow
+tqdm
+PyYAML
+
+# ---------- Deep Learning ----------
+torch
+torchvision
+torchaudio
+
+# ---------- Video & Audio ----------
+moviepy
+ffmpeg-python
+
+# ---------- Vision Models ----------
+ultralytics
+open-clip-torch
+transformers
+sentence-transformers
+
+# ---------- Speech ----------
+openai-whisper
+
+# ---------- API ----------
+fastapi
+uvicorn
+
+# ---------- Vector Search ----------
+faiss-cpu
+
+# ---------- Utilities ----------
+scikit-learn
